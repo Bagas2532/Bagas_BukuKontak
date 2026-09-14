@@ -40,8 +40,8 @@ class _HomeScreenState extends State<HomeScreen> {
   // List data kontak awal
   final List<Map<String, String>> _daftarKontak = [
     {
-      'nama': 'Bagoes Vernanda',
-      'email': 'nisa@gmail.com',
+      'nama': 'Naufal Rozzak A',
+      'email': 'naufalrozzak@gmail.com',
       'phone': '0895421903057',
     },
   ];
